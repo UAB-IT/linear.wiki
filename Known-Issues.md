@@ -1,1 +1,1 @@
-Welcome to the Ember wiki!
+This page contains a list of known bugs within the project and their status
