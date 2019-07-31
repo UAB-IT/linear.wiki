@@ -1,1 +1,3 @@
-This page contains a list of known bugs within the project and their status
+This page contains a list of known bugs within the project and their status.
+
+- Button hover state has green text instead of black when button is positioned in the sidebar area. This bug is due to overzealous central CSS. See [Issue #47](https://github.com/UAB-IT/Ember/issues/47).
