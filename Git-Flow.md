@@ -1,9 +1,6 @@
 
 ## Versioning
-This repository uses the standard X.Y.Z version notation. 
-X should be incremented when non backwards compatible code is added to the project. When X is incremented, Y and Z is reset to 0
-Y is incremented when a new feature or functionality is added. When Y is incremented, Z is reset to 0.
-Z is incremented when a backwards compatible change to the code is made that does not introduce a new feature, such as a bug fix. 
+See https://github.com/UAB-IT/Ember/wiki/Versioning for more versioning information
 
 ## Git Workflow
 Branches:
