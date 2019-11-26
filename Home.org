@@ -1,6 +1,8 @@
 ** Contributing
 See the [[https://github.com/UAB-IT/website-design/blob/master/.github/CONTRIBUTING.md][contributor guide]] to get set up and start developing on this project.
 
+Review the [[https://github.com/UAB-IT/website-design/wiki/Code-Comment-Guide][code comment guide]] and [[https://github.com/UAB-IT/website-design/wiki/SCSS-Style-Guide][SCSS Style guide]] to get the most out of development and help keep the code base clean and well documented.
+
 ** Supported Browsers
 
 |Browser | Version (Desktop) | Version (Mobile)|
@@ -12,3 +14,10 @@ See the [[https://github.com/UAB-IT/website-design/blob/master/.github/CONTRIBUT
 |Opera   | 44                | 46|
 
 *IE 11 gets partial support. Use progressive enhancement to improve the experience on modern browsers, ensure IE 11 is still accessible and does not suffer from any critical visual or layout issues.
+
+** More Resources
+If you're developing on the Joomla side, take a look at these [[https://github.com/UAB-IT/website-design/wiki/Helpful-Links][helpful links]] and the resources below:
+
+- [[https://github.com/UAB-IT/website-design/wiki/Image-Sizes-and-Compression][Image Sizes and Compression]]
+- [[https://github.com/UAB-IT/website-design/wiki/Module-Prefixes][Module Prefixes]]
+- [[https://github.com/UAB-IT/website-design/wiki/Creating-a-Calendar-Widget][Creating a calendar widget]]
