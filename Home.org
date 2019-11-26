@@ -1,0 +1,11 @@
+** Supported Browsers
+
+|Browser | Version (Desktop) | Version (Mobile)|
+|IE      | 11*               | N/A|
+|Edge    | 16                | N/A|
+|FireFox | 52                | 67|
+|Chrome  | 57                | 75|
+|Safari  | 10.1              | 10.3|
+|Opera   | 44                | 46|
+
+*IE 11 gets partial support. Use progressive enhancement to improve the experience on modern browsers, ensure IE 11 is still accessible and does not suffer from any critical visual or layout issues.
