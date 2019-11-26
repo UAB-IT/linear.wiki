@@ -38,33 +38,3 @@ Use semantic names for classes. Describe their purpose, not their use exact case
 
 ## Whitespace
 Thoughtful use of whitespace promotes faster readability. Use 1 blank new line between every rule, 3 between loosely related rules, and 5 between sections.
-
-## File Structure
-```
-src/
-  js/
-    _file.js
-  scss/
-    core/
-      _functions.scss
-      _mixins.scss
-    base/
-      _document.scss
-      _typography.scss
-      ...
-    widgetkit/
-      core/
-        _grid.scss
-      _wk-component.scss
-    areas/
-      _layout.scss
-      _navigation.scss
-      ...
-  _config.scss
-  style.scss
-lib/
-  scripts/
-    scripts.js
-  styles/
-    style.css
-```
