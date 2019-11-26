@@ -1,5 +1,5 @@
 ** Contributing
-See the [contributor guide](https://github.com/UAB-IT/website-design/blob/master/.github/CONTRIBUTING.md) to get set up and start developing on this project.
+See the [[https://github.com/UAB-IT/website-design/blob/master/.github/CONTRIBUTING.md][contributor guide]] to get set up and start developing on this project.
 
 ** Supported Browsers
 
