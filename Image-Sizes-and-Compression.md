@@ -3,6 +3,7 @@ Refer to the UAB [Brand Toolkit](https://www.uab.edu/toolkit/web/web-images) for
 ## Image Sizes
 * Banner: 1600 x 300
 * Illustrations: 266 x 176
+* News: 640 x 360
 * Large: 1280 x 720
 * Medium: 640 x auto
 * Small: 320 x auto
